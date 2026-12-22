@@ -15,6 +15,14 @@ It was wrong.
 
 If you’ve arrived here with a little green camera, a Raspberry Pi and no idea where the software has gone, you’re in good company. You’ll find the [Naturebytes camera programme](https://github.com/naturebytes/Naturebytes-RaspPi-Dev/blob/master/Pixel/Scripts/nbcamera.py) and the [assembly guides and operating system images](https://naturebytes.org/2020/09/03/wildlife-cam-kit-resources/) on the original developers’ sites. I’m writing my own replacement software and recording what I discover along the way.
 
+## Learning log
+
+I am keeping a chronological record of the development of Hamilton,
+including the practical challenges, technical decisions, experiments
+and skills acquired along the way.
+
+[Read my learning log](Hamilton_Learning_Log.md)
+
 ## Why Hamilton?
 
 I name my projects after women whose work in science and technology I admire. This camera is named after [Margaret Hamilton](https://en.wikipedia.org/wiki/Margaret_Hamilton_(software_engineer)), who led the team at MIT that developed the onboard flight software for the Apollo missions.

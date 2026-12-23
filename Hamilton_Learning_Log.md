@@ -1,5 +1,9 @@
 # Hamilton | Learning log
 
+I started keeping a learning log because my memory has been rather unreliable since a head injury some years ago. Writing things down, particularly explaining why something works, has become an important part of how I learn.
+
+I’ve decided to share it because, as a beginner, I’m often more interested in how someone arrived at a solution than in the solution itself. Perhaps there are others who feel much the same.
+
 ## 22 December 2026 | Timekeeping and retrieving photographs
 
 I’d expected fitting the replacement clock to be the more difficult of today’s two jobs. In the event, it took me considerably longer to retrieve a photograph.
